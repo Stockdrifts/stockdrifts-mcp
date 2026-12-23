@@ -1,11 +1,11 @@
 ---
 name: stockdrifts
-description: Research stock ownership with the StockDrifts MCP tools. Use when the user asks which funds hold or bought a stock, what a 13F fund's holdings, changes or average buy price are, for company KPI history, for Korean insider buying (DART), or for Japanese large-shareholder filings and investor ratings (EDINET).
+description: Research stock ownership with the StockDrifts MCP tools. Use when the user asks which funds hold or bought a stock, what a 13F fund's holdings, changes or average buy price are, for company KPI history, for what executives said on earnings calls, for Korean insider buying (DART), or for Japanese large-shareholder filings and investor ratings (EDINET).
 ---
 
 # StockDrifts ownership research
 
-The `stockdrifts` MCP server exposes 32 read-only tools. Tool names end in the market they cover: `_us` (13F funds), `_kr` (Korea, DART), `_jp` (Japan, EDINET). `get_kpi` and `screen_insiders` are cross-market.
+The `stockdrifts` MCP server exposes 33 read-only tools. Tool names end in the market they cover: `_us` (13F funds), `_kr` (Korea, DART), `_jp` (Japan, EDINET). `get_kpi`, `search_transcripts` and `screen_insiders` are cross-market.
 
 ## Pick the tool by question
 
@@ -16,6 +16,7 @@ The `stockdrifts` MCP server exposes 32 read-only tools. Tool names end in the m
 | What does this fund own? What changed last quarter? | `search_investors_us` to get the CIK, then `get_investor_holdings_us` or `get_investor_changes_us` |
 | Which funds specialise in a sector? | `screen_investor_sector_exposure_us` |
 | KPI history for a company | `get_kpi` |
+| What did management say about a topic on earnings calls? | `search_transcripts` with `q`, and `ticker` to narrow it to one company |
 | Korean insider buying across the market | `list_top_buys_kr`, `list_recent_trades_kr`, or `screen_insiders` with `country: "KR"` |
 | Korean trades announced but not yet executed | `list_plans_kr`, then `get_plan_executions_kr` |
 | Korean insiders with the best record | `list_leaderboard_kr` |

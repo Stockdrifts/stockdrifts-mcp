@@ -2,16 +2,16 @@
   "name": "stockdrifts",
   "owner": {
     "name": "StockDrifts",
-    "email": "hk@stockdrifts.io"
+    "url": "https://www.stockdrifts.io"
   },
   "plugins": [
     {
       "name": "stockdrifts",
       "source": "./",
-      "description": "Rated US 13F funds and their average buy prices, company KPIs, Japanese large-shareholder filings with investor ratings, and Korean insider buys."
+      "description": "Rated US 13F funds and their average buy prices, company KPIs, earnings-call search, Japanese large-shareholder filings with investor ratings, and Korean insider trades."
     }
   ],
   "metadata": {
-    "description": "StockDrifts ownership data for AI agents: rated 13F funds, company KPIs, Japanese and Korean filings."
+    "description": "StockDrifts ownership data for AI agents: rated 13F funds, company KPIs, earnings calls, Japanese and Korean filings."
   }
 }

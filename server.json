@@ -3,8 +3,8 @@
   "name": "io.stockdrifts/mcp",
   "title": "StockDrifts",
   "description": "Rated 13F funds with average buy prices, company KPIs, Japan investor ratings, Korea insider buys.",
-  "version": "1.29.0",
-  "websiteUrl": "https://www.stockdrifts.io/api-docs",
+  "version": "1.30.0",
+  "websiteUrl": "https://www.stockdrifts.io/mcp",
   "repository": {
     "url": "https://github.com/Stockdrifts/stockdrifts-mcp",
     "source": "github"
@@ -12,12 +12,12 @@
   "remotes": [
     {
       "type": "streamable-http",
-      "url": "https://mcp.stockdrifts.io/mcp/",
+      "url": "https://mcp.stockdrifts.io/mcp",
       "headers": [
         {
           "name": "Authorization",
-          "description": "Bearer <your StockDrifts API key>. Create one at https://app.stockdrifts.io/settings/api-keys",
-          "isRequired": true,
+          "description": "Optional. Bearer <your StockDrifts API key>, for clients without OAuth sign-in. Create one at https://app.stockdrifts.io/settings/mcp-api",
+          "isRequired": false,
           "isSecret": true
         }
       ]

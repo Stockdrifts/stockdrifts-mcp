@@ -2,7 +2,7 @@
   "mcpServers": {
     "stockdrifts": {
       "type": "http",
-      "url": "https://mcp.stockdrifts.io/mcp/",
+      "url": "https://mcp.stockdrifts.io/mcp",
       "headers": {
         "Authorization": "Bearer ${user_config.api_key}"
       }
