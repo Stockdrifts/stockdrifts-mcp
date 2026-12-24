@@ -1,4 +1,6 @@
 # StockDrifts MCP Server
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-stockdrifts-stockdrifts-mcp-2b37414c/badge.svg)](https://www.tensorblock.co/mcp/servers/github-stockdrifts-stockdrifts-mcp-2b37414c)
+
 
 Ownership data for AI agents: rated US 13F funds with estimated average buy prices, company KPIs, earnings-call search, Japanese large-shareholding (5% rule) reports with rated investors, and Korean insider trades.
 
